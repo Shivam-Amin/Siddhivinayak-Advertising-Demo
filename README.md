@@ -1,4 +1,4 @@
-# Siddhivinayak Outdoor website concept
+# Siddhivinayak Advertising website concept
 
 A static, responsive five-page concept site for discussion:
 
