@@ -1,6 +1,6 @@
 document.querySelectorAll('a[href="index.html"],a[href="./index.html"]').forEach(link=>link.setAttribute('href','./'));
 const homeMain=document.querySelector('main');
-if(homeMain&&(location.pathname==='/'||location.pathname.endsWith('/index.html'))){
+if(homeMain&&(location.pathname.endsWith('/')||location.pathname.endsWith('/index.html'))){
   const portfolio=homeMain.querySelector('.section.dark');
   const industries=document.createElement('section');
   industries.className='section industries-section';
