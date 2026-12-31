@@ -1,0 +1,1 @@
+.stat-fade-in{animation:statFade .65s ease-out both}@keyframes statFade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.stat-fade-in{animation:none}}

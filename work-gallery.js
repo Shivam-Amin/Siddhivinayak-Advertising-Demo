@@ -1,3 +1,4 @@
+document.querySelectorAll('a[href="index.html"],a[href="./index.html"]').forEach(link=>link.setAttribute('href','./'));
 const cards=[...document.querySelectorAll('.work-card')];
 if(cards.length){
   const overlay=document.createElement('div');overlay.className='case-modal';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','Campaign details');
