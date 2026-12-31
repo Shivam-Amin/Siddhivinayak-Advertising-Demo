@@ -26,6 +26,8 @@ if(currentPage==='about'){
     details.innerHTML='<div><h3>Our vision</h3><p>Help brands build visible, meaningful connections with people in the places they move through.</p></div><div><h3>Our approach</h3><p>Listen to the brief, plan with care, and stay accountable through execution and client servicing.</p></div>';
     copy.append(details);
   }
+  const leadership=document.querySelector('.section.dark .split');
+  if(leadership&&leadership.children.length>1)leadership.insertBefore(leadership.lastElementChild,leadership.firstElementChild);
 }
 if(currentPage==='contact'){
   const hero=document.querySelector('.page-hero');
