@@ -29,7 +29,7 @@
 .about-brief img{height:390px;object-fit:cover}
 .clients-content{background:var(--paper);padding-top:24px}
 .client-logo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.client-logo{min-height:110px;display:grid;place-items:center;background:#efeee9;border:1px solid #e2e0da;color:#858b8b;font:700 12px Manrope;letter-spacing:.06em}
+.client-logo{min-height:110px;display:grid;place-items:center;background:#ffffff;border:1px solid #e2e0da;color:#858b8b;font:700 12px Manrope;letter-spacing:.06em}
 .client-logo img{display:block;width:min(80%,190px);height:46px;object-fit:contain}
 .clients-content .notice{margin-top:18px}
 .services-content{padding-top:0!important;padding-bottom:28px}
